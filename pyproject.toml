@@ -1,0 +1,10 @@
+[project]
+name = "hello-agent"
+version = "0.1.0"
+description = "OpenAI Agents SDK demo: one Agent on two providers (OpenAI & Gemini), switched via .env"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai-agents>=0.21.0",
+    "python-dotenv>=1.2.2",
+]
